@@ -1,0 +1,1 @@
+{"schema":"venue-release/2","seq":2,"batch":"closed","issuedAt":"2026-12-12T09:06:00+08:00","notice":"closed/notice.json","floors":{"1":{"rev":"open","map":"open/floors/1.open.json"},"2":{"rev":"closed","map":"closed/floors/2.closed.json"},"3":{"rev":"open","map":"open/floors/3.open.json"}}}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release-open/
+release-closed/
+verify/shots/
+verify/acceptance-results.json
+verify/report.md
+work/
+.git/
+*.pyc
+__pycache__/
+.DS_Store

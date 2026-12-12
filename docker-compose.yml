@@ -1,0 +1,16 @@
+services:
+  venue-publication:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: venue-evacuation-publication:1.0.0
+    container_name: venue-evacuation-publication
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/data/current.json', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    # 如需在容器内直接运行 Chromium 三时序验收，可改用带 playwright 的镜像或在宿主机执行 npm run verify。

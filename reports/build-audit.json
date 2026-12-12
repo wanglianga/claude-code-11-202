@@ -1,0 +1,186 @@
+{
+  "floors": {
+    "1-open": {
+      "includedRoutes": [
+        "main",
+        "backup"
+      ],
+      "includedExits": [
+        "西口",
+        "东口",
+        "东侧无阶出口"
+      ],
+      "publicRooms": 64,
+      "marks": 104,
+      "legendKeys": 41,
+      "rejected": [
+        {
+          "kind": "route",
+          "id": "staff-passage",
+          "label": "staff",
+          "reason": "route-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内交班门",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 35,
+          "reason": "marker-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内测绘参考",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 50,
+          "reason": "referenced-legend-not-approved"
+        }
+      ]
+    },
+    "2-open": {
+      "includedRoutes": [
+        "main",
+        "backup"
+      ],
+      "includedExits": [
+        "西口",
+        "东口",
+        "东侧无阶出口"
+      ],
+      "publicRooms": 64,
+      "marks": 104,
+      "legendKeys": 41,
+      "rejected": [
+        {
+          "kind": "route",
+          "id": "staff-passage",
+          "label": "staff",
+          "reason": "route-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内交班门",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 35,
+          "reason": "marker-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内测绘参考",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 50,
+          "reason": "referenced-legend-not-approved"
+        }
+      ]
+    },
+    "3-open": {
+      "includedRoutes": [
+        "main",
+        "backup"
+      ],
+      "includedExits": [
+        "西口",
+        "东口",
+        "东侧无阶出口"
+      ],
+      "publicRooms": 64,
+      "marks": 104,
+      "legendKeys": 41,
+      "rejected": [
+        {
+          "kind": "route",
+          "id": "staff-passage",
+          "label": "staff",
+          "reason": "route-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内交班门",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 35,
+          "reason": "marker-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内测绘参考",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 50,
+          "reason": "referenced-legend-not-approved"
+        }
+      ]
+    },
+    "2-closed": {
+      "includedRoutes": [
+        "detour",
+        "backup"
+      ],
+      "includedExits": [
+        "西口",
+        "改走东口",
+        "东侧无阶出口"
+      ],
+      "publicRooms": 63,
+      "marks": 104,
+      "legendKeys": 41,
+      "rejected": [
+        {
+          "kind": "route",
+          "id": "main",
+          "label": "walk",
+          "reason": "route-not-approved"
+        },
+        {
+          "kind": "route",
+          "id": "staff-passage",
+          "label": "staff",
+          "reason": "route-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内交班门",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 35,
+          "reason": "marker-not-approved"
+        },
+        {
+          "kind": "marker",
+          "label": "馆内测绘参考",
+          "target": "staff-mark",
+          "x": 600,
+          "y": 50,
+          "reason": "referenced-legend-not-approved"
+        }
+      ]
+    }
+  },
+  "releases": {
+    "openConvention": {
+      "release": "open",
+      "floors": {
+        "1": "open",
+        "2": "open",
+        "3": "open"
+      }
+    },
+    "closedConvention": {
+      "release": "closed",
+      "floors": {
+        "1": "open",
+        "2": "closed",
+        "3": "open"
+      },
+      "notice": {
+        "floor": 2,
+        "title": "二楼临时离场指引",
+        "ordinary": "到临时围挡前右转，沿中部通道到东口。",
+        "stepFree": "沿下方通道向东，由东侧无阶出口离开。"
+      }
+    }
+  }
+}

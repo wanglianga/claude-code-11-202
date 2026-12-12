@@ -1,0 +1,14 @@
+{
+  "release": "closed",
+  "floors": {
+    "1": "open",
+    "2": "closed",
+    "3": "open"
+  },
+  "notice": {
+    "floor": 2,
+    "title": "二楼临时离场指引",
+    "ordinary": "到临时围挡前右转，沿中部通道到东口。",
+    "stepFree": "沿下方通道向东，由东侧无阶出口离开。"
+  }
+}
